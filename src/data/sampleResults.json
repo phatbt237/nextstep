@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sample-ir",
+    "label": "Nhà Phân tích - Công nghệ",
+    "scores": { "realistic": 68, "investigative": 92, "artistic": 40, "social": 35, "enterprising": 45, "conventional": 58 },
+    "top_careers": [
+      { "career_id": "software-engineer", "match_percent": 94, "reason": "Điểm Investigative và Realistic cao cho thấy bạn thích tư duy logic và tạo ra sản phẩm cụ thể — rất phù hợp với lập trình." },
+      { "career_id": "data-scientist", "match_percent": 90, "reason": "Khả năng phân tích, tìm quy luật trong dữ liệu là thế mạnh nổi bật của nhóm Investigative." },
+      { "career_id": "eng-electrical", "match_percent": 82, "reason": "Sự kết hợp giữa tư duy kỹ thuật (Realistic) và nghiên cứu (Investigative) phù hợp với công việc thiết kế hệ thống." },
+      { "career_id": "biotech-researcher", "match_percent": 76, "reason": "Bạn có xu hướng thích nghiên cứu chuyên sâu, phù hợp với môi trường phòng lab." }
+    ],
+    "summary_text": "Bạn thuộc nhóm tính cách Investigative - Realistic, thích giải quyết vấn đề bằng logic và dữ liệu, đồng thời thích nhìn thấy thành quả cụ thể từ công việc kỹ thuật."
+  },
+  {
+    "id": "sample-sa",
+    "label": "Người Kết nối - Sáng tạo",
+    "scores": { "realistic": 25, "investigative": 45, "artistic": 70, "social": 90, "enterprising": 50, "conventional": 30 },
+    "top_careers": [
+      { "career_id": "teacher", "match_percent": 93, "reason": "Điểm Social cao thể hiện mong muốn giúp đỡ, truyền đạt kiến thức cho người khác." },
+      { "career_id": "counselor", "match_percent": 89, "reason": "Bạn có khả năng lắng nghe và đồng cảm tốt, phù hợp với công việc tư vấn định hướng." },
+      { "career_id": "writer", "match_percent": 79, "reason": "Điểm Artistic khá cao cho thấy bạn thích thể hiện ý tưởng qua ngôn từ, câu chuyện." },
+      { "career_id": "social-worker", "match_percent": 75, "reason": "Mong muốn hỗ trợ cộng đồng phù hợp với vai trò kết nối nguồn lực xã hội." }
+    ],
+    "summary_text": "Bạn thuộc nhóm Social - Artistic, luôn quan tâm đến cảm xúc và sự phát triển của người khác, đồng thời có khả năng diễn đạt, sáng tạo tốt."
+  },
+  {
+    "id": "sample-ec",
+    "label": "Nhà Lãnh đạo - Tổ chức",
+    "scores": { "realistic": 30, "investigative": 40, "artistic": 25, "social": 55, "enterprising": 88, "conventional": 75 },
+    "top_careers": [
+      { "career_id": "entrepreneur", "match_percent": 91, "reason": "Điểm Enterprising rất cao cho thấy bạn thích dẫn dắt, chịu rủi ro để đạt mục tiêu kinh doanh." },
+      { "career_id": "sales-manager", "match_percent": 87, "reason": "Khả năng thuyết phục và cạnh tranh phù hợp với môi trường kinh doanh, bán hàng." },
+      { "career_id": "marketing-manager", "match_percent": 83, "reason": "Sự kết hợp giữa sáng kiến (Enterprising) và tổ chức (Conventional) phù hợp với quản lý chiến dịch." },
+      { "career_id": "accountant", "match_percent": 70, "reason": "Điểm Conventional cao thể hiện khả năng làm việc có hệ thống, chính xác với số liệu." }
+    ],
+    "summary_text": "Bạn thuộc nhóm Enterprising - Conventional, có tố chất lãnh đạo, thích tổ chức công việc bài bản và theo đuổi mục tiêu rõ ràng."
+  },
+  {
+    "id": "sample-ar",
+    "label": "Người Sáng tạo - Thực hành",
+    "scores": { "realistic": 72, "investigative": 38, "artistic": 85, "social": 30, "enterprising": 55, "conventional": 20 },
+    "top_careers": [
+      { "career_id": "architect", "match_percent": 92, "reason": "Điểm Artistic và Realistic cao cho thấy bạn thích thiết kế những công trình vừa đẹp vừa thực tế." },
+      { "career_id": "graphic-designer", "match_percent": 85, "reason": "Khả năng sáng tạo hình ảnh kết hợp với sự tỉ mỉ trong thực hành." },
+      { "career_id": "fashion-designer", "match_percent": 80, "reason": "Bạn thích tạo ra sản phẩm cụ thể mang dấu ấn thẩm mỹ cá nhân." },
+      { "career_id": "filmmaker", "match_percent": 74, "reason": "Đam mê kể chuyện bằng hình ảnh phù hợp với công việc sản xuất phim, video." }
+    ],
+    "summary_text": "Bạn thuộc nhóm Artistic - Realistic, vừa có óc thẩm mỹ vừa thích tạo ra sản phẩm hữu hình, phù hợp các ngành thiết kế và sáng tạo ứng dụng."
+  },
+  {
+    "id": "sample-ci",
+    "label": "Người Phân tích - Cẩn trọng",
+    "scores": { "realistic": 35, "investigative": 65, "artistic": 20, "social": 40, "enterprising": 42, "conventional": 90 },
+    "top_careers": [
+      { "career_id": "auditor", "match_percent": 90, "reason": "Điểm Conventional rất cao cho thấy bạn cẩn thận, tuân thủ quy trình — phù hợp với kiểm toán." },
+      { "career_id": "accountant", "match_percent": 88, "reason": "Sự chính xác và yêu thích làm việc với số liệu là thế mạnh của bạn." },
+      { "career_id": "data-analyst", "match_percent": 81, "reason": "Kết hợp giữa Investigative và Conventional phù hợp với phân tích dữ liệu có hệ thống." },
+      { "career_id": "banker", "match_percent": 73, "reason": "Bạn phù hợp với môi trường làm việc có quy trình rõ ràng như ngân hàng." }
+    ],
+    "summary_text": "Bạn thuộc nhóm Conventional - Investigative, tỉ mỉ, có tổ chức và thích công việc đòi hỏi độ chính xác cao."
+  }
+]

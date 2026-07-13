@@ -1,0 +1,147 @@
+[
+  {
+    "career_id": "software-engineer",
+    "career_name": "Kỹ sư Phần mềm",
+    "cover_note": "Một ngày làm việc tại công ty công nghệ, xen kẽ giữa lập trình tập trung và họp nhóm.",
+    "timeline": [
+      { "time": "08:30", "title": "Daily stand-up", "description": "Họp nhanh 15 phút với team để báo cáo tiến độ hôm qua, kế hoạch hôm nay và các vướng mắc." },
+      { "time": "09:00", "title": "Lập trình tính năng mới", "description": "Viết code cho tính năng gợi ý ngành nghề bằng AI, tự kiểm thử trước khi gửi review." },
+      {
+        "time": "11:00",
+        "title": "Code review",
+        "description": "Đọc và góp ý code của đồng nghiệp để đảm bảo chất lượng trước khi merge.",
+        "quiz": {
+          "question": "Khi review thấy code đồng nghiệp có lỗi logic, bạn nên làm gì?",
+          "options": ["Tự sửa luôn mà không nói gì", "Comment rõ vấn đề kèm gợi ý hướng sửa", "Bỏ qua vì không phải việc của mình", "Từ chối merge mà không giải thích"],
+          "correctIndex": 1,
+          "explanation": "Góp ý cụ thể, mang tính xây dựng giúp đồng nghiệp học hỏi và giữ chất lượng code chung."
+        }
+      },
+      { "time": "13:30", "title": "Debug sự cố production", "description": "Hệ thống báo lỗi, cùng team truy vết log để tìm nguyên nhân và vá lỗi khẩn cấp." },
+      { "time": "15:30", "title": "Trao đổi với Product Manager", "description": "Thảo luận yêu cầu tính năng tiếp theo, ước lượng thời gian hoàn thành." },
+      { "time": "17:00", "title": "Viết tài liệu & tổng kết ngày", "description": "Cập nhật tài liệu kỹ thuật, ghi chú công việc dang dở để hôm sau tiếp tục." }
+    ]
+  },
+  {
+    "career_id": "doctor",
+    "career_name": "Bác sĩ Đa khoa",
+    "cover_note": "Một ngày làm việc tại bệnh viện với lịch khám dày đặc và áp lực ra quyết định nhanh.",
+    "timeline": [
+      { "time": "07:00", "title": "Giao ban khoa", "description": "Nghe báo cáo tình hình bệnh nhân qua đêm, phân công công việc trong ngày." },
+      { "time": "07:30", "title": "Khám bệnh nhân nội trú", "description": "Thăm khám, theo dõi diễn tiến và điều chỉnh phác đồ điều trị cho từng bệnh nhân." },
+      {
+        "time": "09:30",
+        "title": "Khám ngoại trú",
+        "description": "Tiếp nhận, chẩn đoán và tư vấn điều trị cho bệnh nhân đến khám tại phòng khám.",
+        "quiz": {
+          "question": "Một bệnh nhân mô tả triệu chứng mơ hồ và có vẻ lo lắng. Bạn nên ưu tiên điều gì?",
+          "options": ["Kê đơn nhanh để kịp bệnh nhân tiếp theo", "Lắng nghe kỹ, hỏi thêm để xác định đúng vấn đề", "Yêu cầu làm hết tất cả xét nghiệm có thể", "Chuyển ngay cho bác sĩ khác"],
+          "correctIndex": 1,
+          "explanation": "Khai thác bệnh sử kỹ càng giúp chẩn đoán chính xác hơn và tránh chỉ định thừa."
+        }
+      },
+      { "time": "12:00", "title": "Nghỉ trưa ngắn", "description": "Tranh thủ ăn trưa và cập nhật hồ sơ bệnh án còn dang dở." },
+      {
+        "time": "14:00",
+        "title": "Xử lý ca cấp cứu",
+        "description": "Một bệnh nhân nhập viện trong tình trạng nguy cấp, cần hội chẩn nhanh với đồng nghiệp.",
+        "quiz": {
+          "question": "Trong tình huống cấp cứu, kỹ năng nào quan trọng nhất?",
+          "options": ["Ra quyết định nhanh dựa trên dữ liệu có sẵn", "Chờ hội chẩn đầy đủ tất cả chuyên khoa", "Ưu tiên hoàn thiện giấy tờ trước", "Hỏi ý kiến bệnh nhân trước khi hành động"],
+          "correctIndex": 0,
+          "explanation": "Cấp cứu đòi hỏi ra quyết định nhanh, chính xác dựa trên thông tin hiện có để cứu sống bệnh nhân kịp thời."
+        }
+      },
+      { "time": "17:00", "title": "Ghi hồ sơ bệnh án", "description": "Hoàn thiện hồ sơ, bàn giao ca trực cho kíp trực tối." }
+    ]
+  },
+  {
+    "career_id": "graphic-designer",
+    "career_name": "Nhà thiết kế Đồ họa",
+    "cover_note": "Một ngày sáng tạo tại studio thiết kế, cân bằng giữa ý tưởng và deadline khách hàng.",
+    "timeline": [
+      { "time": "09:00", "title": "Xem brief khách hàng", "description": "Đọc yêu cầu thiết kế bộ nhận diện thương hiệu mới, ghi chú các điểm cần làm rõ." },
+      { "time": "10:00", "title": "Phác thảo ý tưởng", "description": "Vẽ tay hoặc digital sketch nhiều phương án concept khác nhau." },
+      {
+        "time": "13:00",
+        "title": "Thiết kế trên phần mềm",
+        "description": "Dựng chi tiết logo, bảng màu, typography trên Illustrator/Photoshop.",
+        "quiz": {
+          "question": "Khách hàng thích một mẫu logo nhưng bạn thấy nó khó ứng dụng lên các ấn phẩm khác. Bạn nên làm gì?",
+          "options": ["Làm theo đúng ý khách hàng không góp ý", "Giải thích vấn đề và đề xuất phương án cải tiến", "Từ chối thực hiện dự án", "Tự ý đổi sang mẫu khác không thông báo"],
+          "correctIndex": 1,
+          "explanation": "Nhà thiết kế cần cân bằng giữa mong muốn khách hàng và tính ứng dụng thực tế, đưa ra giải pháp thuyết phục."
+        }
+      },
+      { "time": "15:00", "title": "Họp trình bày phương án", "description": "Thuyết trình 2-3 concept thiết kế và giải thích ý tưởng đằng sau mỗi phương án." },
+      { "time": "16:30", "title": "Chỉnh sửa theo phản hồi", "description": "Tiếp thu góp ý, tinh chỉnh màu sắc, bố cục cho phù hợp hơn." }
+    ]
+  },
+  {
+    "career_id": "teacher",
+    "career_name": "Giáo viên",
+    "cover_note": "Một ngày đứng lớp và chuẩn bị bài giảng tại trường THPT.",
+    "timeline": [
+      { "time": "07:00", "title": "Chuẩn bị lên lớp", "description": "Rà lại giáo án, chuẩn bị đồ dùng dạy học cho tiết đầu tiên." },
+      { "time": "07:30", "title": "Giảng dạy tiết 1-2", "description": "Truyền đạt kiến thức mới, tổ chức hoạt động nhóm để học sinh tương tác." },
+      {
+        "time": "10:00",
+        "title": "Xử lý tình huống trong lớp",
+        "description": "Một học sinh mất tập trung, làm ảnh hưởng đến lớp học.",
+        "quiz": {
+          "question": "Bạn nên xử lý học sinh gây mất trật tự trong giờ học như thế nào?",
+          "options": ["Phê bình gay gắt trước cả lớp", "Nhẹ nhàng nhắc nhở và trao đổi riêng sau giờ học", "Phớt lờ để tiếp tục bài giảng", "Đuổi ra khỏi lớp ngay lập tức"],
+          "correctIndex": 1,
+          "explanation": "Xử lý khéo léo, tôn trọng học sinh giúp duy trì kỷ luật mà không làm tổn thương tâm lý các em."
+        }
+      },
+      { "time": "13:30", "title": "Chấm bài kiểm tra", "description": "Chấm điểm, nhận xét bài làm của học sinh, tổng hợp điểm số." },
+      { "time": "15:00", "title": "Họp chuyên môn tổ bộ môn", "description": "Trao đổi phương pháp giảng dạy, thống nhất kế hoạch kiểm tra chung." },
+      { "time": "16:30", "title": "Soạn giáo án cho ngày mai", "description": "Chuẩn bị nội dung, slide và hoạt động cho bài giảng tiếp theo." }
+    ]
+  },
+  {
+    "career_id": "marketing-manager",
+    "career_name": "Quản lý Marketing",
+    "cover_note": "Một ngày điều phối chiến dịch quảng bá sản phẩm mới ra thị trường.",
+    "timeline": [
+      { "time": "08:30", "title": "Xem báo cáo hiệu suất chiến dịch", "description": "Kiểm tra số liệu quảng cáo, tỷ lệ chuyển đổi từ hôm trước." },
+      {
+        "time": "09:30",
+        "title": "Họp lên ý tưởng chiến dịch",
+        "description": "Brainstorm cùng team nội dung, thiết kế cho chiến dịch ra mắt sản phẩm.",
+        "quiz": {
+          "question": "Ngân sách quảng cáo bị cắt giảm 30% giữa chiến dịch. Bạn nên ưu tiên điều gì?",
+          "options": ["Dừng toàn bộ chiến dịch", "Phân tích kênh nào hiệu quả nhất để tập trung ngân sách còn lại", "Giữ nguyên phân bổ ngân sách cũ", "Tăng chi cho kênh có chi phí thấp nhất bất kể hiệu quả"],
+          "correctIndex": 1,
+          "explanation": "Ra quyết định dựa trên dữ liệu hiệu suất giúp tối ưu ngân sách hạn chế mà vẫn đạt mục tiêu."
+        }
+      },
+      { "time": "11:00", "title": "Duyệt nội dung sáng tạo", "description": "Xem và góp ý bản nháp video, hình ảnh quảng cáo từ team creative." },
+      { "time": "14:00", "title": "Làm việc với đối tác truyền thông", "description": "Đàm phán vị trí đăng bài, ngân sách booking KOL/Influencer." },
+      { "time": "16:00", "title": "Báo cáo với ban giám đốc", "description": "Trình bày kết quả chiến dịch và đề xuất điều chỉnh chiến lược." }
+    ]
+  },
+  {
+    "career_id": "accountant",
+    "career_name": "Kế toán viên",
+    "cover_note": "Một ngày làm việc với sổ sách, số liệu tài chính doanh nghiệp.",
+    "timeline": [
+      { "time": "08:00", "title": "Kiểm tra chứng từ", "description": "Đối chiếu hóa đơn, phiếu thu chi phát sinh trong ngày trước." },
+      { "time": "09:30", "title": "Hạch toán nghiệp vụ", "description": "Nhập liệu các nghiệp vụ kinh tế phát sinh vào phần mềm kế toán." },
+      {
+        "time": "13:00",
+        "title": "Phát hiện chênh lệch số liệu",
+        "description": "Số liệu công nợ không khớp giữa hai bộ phận, cần đối soát lại.",
+        "quiz": {
+          "question": "Khi phát hiện số liệu chênh lệch, bước đầu tiên nên làm là gì?",
+          "options": ["Tự ý sửa số liệu cho khớp", "Rà soát lại từng chứng từ để tìm nguyên nhân chênh lệch", "Báo cáo ngay cho giám đốc mà chưa kiểm tra", "Bỏ qua vì chênh lệch nhỏ"],
+          "correctIndex": 1,
+          "explanation": "Kế toán cần cẩn trọng, xác minh rõ nguyên nhân trước khi điều chỉnh để đảm bảo tính chính xác."
+        }
+      },
+      { "time": "15:00", "title": "Lập báo cáo tài chính", "description": "Tổng hợp số liệu để lập báo cáo tháng cho ban lãnh đạo." },
+      { "time": "16:30", "title": "Lưu trữ chứng từ", "description": "Sắp xếp, lưu trữ chứng từ theo quy định để phục vụ kiểm toán sau này." }
+    ]
+  }
+]

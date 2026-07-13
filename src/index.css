@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-50: #f3f0fc;
+  --primary-100: #e4dcf8;
+  --primary-300: #b8a3ec;
+  --primary-500: #7c5cd9;
+  --primary-700: #5936a8;
+  --primary-900: #2e1c5c;
+
+  --accent-400: #f5a742;
+  --accent-600: #d4801e;
+
+  --bg: #faf9fc;
+  --surface: #ffffff;
+  --text-main: #211b2e;
+  --text-muted: #6b647f;
+  --border: #e5e1ee;
+
+  --realistic: #5936a8;
+  --investigative: #7c5cd9;
+  --artistic: #b8a3ec;
+  --social: #f5a742;
+  --enterprising: #e8896b;
+  --conventional: #6b647f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Sora', sans-serif;
+  margin: 0;
+}
+
+.font-heading {
+  font-family: 'Sora', sans-serif;
+}
+
+/* scroll-reveal utility dùng cho timeline mô phỏng "một ngày làm việc" */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+::selection {
+  background: var(--primary-300);
+  color: var(--primary-900);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--primary-300);
+  border-radius: 4px;
+}
+
+@keyframes stepIn {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.step-anim {
+  animation: stepIn 0.35s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.4s ease;
+}
